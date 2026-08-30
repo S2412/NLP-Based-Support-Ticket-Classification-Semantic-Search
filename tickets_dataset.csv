@@ -1,0 +1,559 @@
+record_id,timestamp,raw_text,category,sentiment,urgency_score
+TKT-1000,2025-12-18T05:34:19Z,"someone changed my recovery email WITHOUT my permission, need help asap #broken ????",Security,Negative,4
+TKT-1001,2025-10-25T18:06:31Z,WHATS THE TYPICAL RESPONSE TIME FOR SUPPORT TICKETS LIKE THIS ONE HTPT://BIT.LY/REFUND-691 #REFUND,Inquiry,Positive,1
+TKT-1002,2026-07-14T04:16:48Z,noticed suspicious activity on my account from an ip in another country 🙄,Security,Negative,5
+TKT-1003,2026-08-03T02:23:07Z,"cant login on chrome but owrks fine on firefox, weird gonna ✅ 😭",Technical,Negative,5
+TKT-1004,2026-02-23T17:40:32Z,"I was charged $149.99 twice this month for my Basic subscription, can someone explain why ?!?! ✅",Billing,Negative,3
+TKT-1005,2025-11-13T20:38:05Z,requesting to enable 2FA but the QR code wont scan &lt; 💀,Security,Negative,4
+TKT-1006,2026-01-23T20:21:51Z,"2fa isnt sending codes to my phone anymore, locked out of my account &gt; @supporth_elp #bug ?!?!",Security,Neutral,4
+TKT-1007,2025-09-09T23:45:44Z,"hope you consider adding  offline mode someday, huge win for us ✅",Feature_Request,Neutral,1
+TKT-1008,2025-10-01T16:33:40Z,"u guys charged my card after i cancelled, pls fix asap 👍 btw",Billing,Negative,2
+TKT-1009,2025-10-26T18:38:17Z,"HI, QUICK QUESTION ABOUT COMPATIBILITY WITH IOS VS ANDROID ... 💀",Inquiry,Positive,4
+TKT-1010,2025-10-02T06:04:42Z,feature idea - schdeuled reports for profile sent weekly via email @help_desk !! afaik,Feature_Request,Positive,2
+TKT-1011,2026-06-20T01:44:24Z,requesting a public api so we can automate reset password wouldn't've ... 😡,Feature_Request,Negative,1
+TKT-1012,2025-12-14T12:01:13Z,any plans to support bulk export for analytics? would save us hours @help_desk #awful ❌,Feature_Request,Positive,3
+TKT-1013,2026-08-15T17:59:16Z,"pls add an undo button, lost an hour of work yesterday &gt; btw",Feature_Request,Neutral,1
+TKT-1014,2025-11-07T00:07:49Z,"the analytics widget is completely blank on my end, see screenshot",Technical,Negative,4
+TKT-1015,2025-11-25T11:02:00Z,awnted to know if profile works offline or requires internet http://support.example.com/ticket/151 !!,Inquiry,Positive,1
+TKT-1016,2026-08-17T18:31:35Z,the invoice #17685 shows an extra fee i dont recognize afaik,Billing,Neutral,1
+TKT-1017,2026-05-25T16:18:12Z,couldn't've adding multi-language support would help our international team a lot @support_help ...,Feature_Request,Neutral,1
+TKT-1018,2025-11-05T09:30:00Z,"DATA BREACH NEWS MADE ME NERVOUS, IS MY PERSONAL INFO SAFE WITH U GUYS &AMP; AFAIK",Security,Negative,5
+TKT-1019,2026-06-01T19:08:37Z,"notifications stopped working AFTER THE last update, tried reinstalling w/o luck",Technical,Negative,3
+TKT-1020,2025-11-04T06:38:17Z,SUGGESTION: LET US  CUSTOMIZE THE CALENDAR DASHBOARD LAYOUT WOULDN'T'VE ????,Feature_Request,Neutral,1
+TKT-1021,2026-07-05T07:41:51Z,whats your data retention policy for deleted accounts 😤,Inquiry,Neutral,2
+TKT-1022,2026-02-15T04:23:22Z,"someone changed my recovery email without my permission, need help asap @support_help #broken #awful",Security,Negative,4
+TKT-1023,2025-11-19T08:21:15Z,found a bug where profile duplicates entries after refresh #broken <br/> <div>,Technical,Negative,3
+TKT-1024,2025-08-29T23:42:36Z,"CAN YOU FORCE LOGOUT ALL SESSIONS, I THINK MY ACCOUNT WAS COMPROMISED @BILLING_TEAM 😤",Security,Negative,3
+TKT-1025,2026-05-06T03:16:39Z,just curious  what the difference is between Premium and the enterprise tier ...,Inquiry,Neutral,1
+TKT-1026,2026-08-14T00:45:48Z,"dashboard has been loading  forever, been stuck on spinner for 10 mins </div> @CustomerCare #bug #broken",Technical,Neutral,5
+TKT-1027,2025-09-20T21:36:02Z,"phishing email pretending to be your support team, reporting it here <p> &amp; https://bit.ly/3xR936fa",Security,Negative,5
+TKT-1028,2025-12-08T03:03:20Z,how many team members can i add on THE Team plan http://support.example.com/ticket/891 ... 🙄 😤,Inquiry,Neutral,1
+TKT-1029,2026-01-28T01:15:06Z,"love that the new billing dashboard finally shows itemized charges, thank u ...",Billing,Negative,3
+TKT-1030,2026-05-15T15:34:45Z,"export to csv fails silently, no error msg no file 😡 😤",Technical,Negative,4
+TKT-1031,2026-01-30T03:35:41Z,"data breach news made me nervous, is my personal info safe with u guys",Security,Negative,5
+TKT-1032,2026-02-22T13:31:12Z,any plans to support bulk expotr for notifications? would save us hours @CustomerCare #refund ?!?! ✅,Feature_Request,Neutral,1
+TKT-1033,2025-10-27T01:47:04Z,is customer support available 24/7 or only business hours https://tinyurl.com/tk552status,Inquiry,Positive,1
+TKT-1034,2026-01-03T03:56:57Z,the invoice #47196 shows an extra fee i dont recognize gonna &lt; <div>,Billing,Neutral,3
+TKT-1035,2025-11-22T03:30:04Z,"dashboard has been loading forever, been stuck on spinner for 10 mins &amp; https://tinyurl.com/tk606status afaik",Technical,Negative,3
+TKT-1036,2026-01-04T21:06:58Z,"i think someone accessed my account, saw a login from an unknown device <div> <p>",Security,Negative,5
+TKT-1037,2025-10-18T14:01:39Z,"the profile widget is completely blank on my end, see screenshot <p> <p> #urgent !!!!! 😭",Technical,Negative,4
+TKT-1038,2026-05-15T04:34:44Z,"can you force logout all sessions, i think my account was compromised",Security,Negative,5
+TKT-1039,2026-03-17T16:11:38Z,would love integration with slack for calendar alerts ✅ 😡,Feature_Request,Neutral,4
+TKT-1040,2025-09-02T18:40:26Z,,Technical,Negative,2
+TKT-1041,2026-02-03T02:12:45Z,is customer support available 2/47 or only business hours &gt; &gt; https://bit.ly/3xR599fa @CustomerCare,Inquiry,Negative,3
+TKT-1042,2026-05-31T01:09:32Z,,Feature_Request,Negative,1
+TKT-1043,2026-02-18T10:48:29Z,MY ACCOUNT GOT LOCKED AFTER MULTIPLE FAILED LOGIN ATTEMPTS THAT WERENT ME,Security,Positive,4
+TKT-1044,2025-10-05T12:06:03Z,my auto-renewal kicked IN even tho i TURNED it off in settings 😭,Billing,Positive,2
+TKT-1045,2025-09-24T15:34:45Z,"Since then I have contacted the help desk no fewer than five separate times, each time being passed to a different representative who had no context on my previous conversations, forcing me to re-explain the entire situation from scratch every single time, which is exhausting and honestly disrespectful of my time as a paying customer.
+
+On top of the billing issue, I have also been experiencing intermittent sync failures between the mobile app and the web dashboard, where changes made on one platform simply do not propagate to the other, sometimes for hours at a time, which has caused real problems for my team since we rely on this data being accurate and up to date at all times.
+
+I really do want to keep using your product because when it works, it works well, and I have recommended it to several colleagues in the past, but my patience is wearing thin and I need to see real action soon or we will have to start evaluating alternatives, which would be a shame after all this time.
+
+At this point I am requesting a full audit of my account, a credit for the affected billing periods, and some kind of concrete timeline for when the sync issue will actually be fixed, because vague reassurances are no longer acceptable to me or to my team who depend on this tool daily. #urgent 🔥",Feature_Request,Positive,1
+TKT-1046,2026-06-12T00:23:04Z,can i get an invoice emailed to accounting@mycompany.com for $9.49 😡,Billing,Negative,4
+TKT-1047,2025-11-27T09:51:49Z,would love integration with slack for analytics alerts <p> &nbsp; http://bit.ly/refund-271,Feature_Request,Neutral,1
+TKT-1048,2025-12-21T22:46:13Z,just curious what the difference is between Starter and the enterprise teir couldn't've &gt; https://bit.ly/3xR177fa,Inquiry,Negative,3
+TKT-1049,2026-05-27T20:21:52Z,"BILLING CYCLE IS CONFUSING, DOES IT RESET ON THE 1ST OR ON SIGNUP DATE HTTP://BIT.LY/REFUND-112 @BILLING_TEAM ?!?!",Billing,Negative,3
+TKT-1050,2026-08-24T03:16:54Z,"love that the new billing dashboard finally shows itemized charges, thank u",Billing,Negative,1
+TKT-1051,2025-12-18T21:52:03Z,"shouldn't've the export widget is completely blank on my end, see screenshot <p> #help #help ✅ 🙄 btw",Technical,Negative,5
+TKT-1052,2026-01-29T06:22:51Z,would love integration with slack for billing alerts 🔥,Feature_Request,Negative,1
+TKT-1053,2025-11-01T20:26:58Z,"export to csv fails silently, no error msg no file &amp; @billing_team #awful !!!!! 😭",Technical,Negative,4
+TKT-1054,2026-01-20T06:40:53Z,"love that the NEW billing DASHBOARD finally shows itemized charges, thank u &nbsp; @CustomerCare #broken 💀",Billing,Neutral,4
+TKT-1055,2026-08-06T05:41:08Z,would love integration with slack for dashboard alerts http://bit.ly/refund-114 😤,Feature_Request,Positive,2
+TKT-1056,2026-01-30T17:37:51Z,"I think someone accessed MY account, saw a login from an unknown device https://tinyurl.com/tk590status ❌",Security,Negative,4
+TKT-1057,2026-06-20T05:18:43Z,can i get an invoice emailed to accounting@mycompany.com for $9.00 &nbsp;,Billing,Negative,5
+TKT-1058,2025-09-29T14:46:05Z,just curious what the difference is between Starter and the enterprise tier &gt; http://bit.ly/refund-682,Inquiry,Neutral,1
+TKT-1059,2026-03-28T15:44:55Z,feature idea - scheduled reports for dashboard sent weekly via email <div> </div> @support_help #bug rn,Feature_Request,Negative,2
+TKT-1060,2026-05-15T16:29:44Z,can i get an invoice emailed to accounting@mycompany.com for $19.00 @help_desk idk,Billing,Neutral,3
+TKT-1061,2025-11-18T13:05:46Z,"hi, quick question about compatibility with ios vs android @help_desk #bug 🔥",Inquiry,Negative,5
+TKT-1062,2026-06-27T06:14:41Z,,Inquiry,Neutral,2
+TKT-1063,2026-05-08T02:54:15Z,FOUND A BUG WHERE BILLING DUPLICATES ENTRIES AFTER REFRESH #BROKEN #URGENT !! 😭,Technical,Negative,5
+TKT-1064,2025-12-08T04:11:21Z,whats your data retention policy for deleted accounts #refund,Inquiry,Neutral,1
+TKT-1065,2026-03-19T22:16:41Z,can i get an invoice emailed to accounting@mycompany.com for $19.00 ain't ... 🙄 🔥,Billing,Neutral,5
+TKT-1066,2026-03-08T08:13:07Z,"the export widget is completely blank on my end, see screenshot ?!?! tbh",Technical,Negative,3
+TKT-1067,2026-01-09T20:19:26Z,"i think someone accessed my account, saw a login from an unknown device ain't #bug ?!?! 😡 tbh",Security,Negative,3
+TKT-1068,2025-09-22T06:05:11Z,FOUND A BUG WHERE EXPORT DUPLICATES ENTRIES AFTER REFRESH #BROKEN 😤 AFAIK,Technical,Negative,4
+TKT-1069,2025-11-24T19:27:08Z,just curious what the difference is between Enterprise and the enterprise tier,Inquiry,Neutral,2
+TKT-1070,2025-12-31T19:52:05Z,"the search widget is completely blank on my end, see screenshot <div> &nbsp; ?!?! 🙄 😤",Technical,Negative,4
+TKT-1071,2026-07-08T06:46:06Z,the app keeps crashing every time i open the profile tab 😡,Technical,Neutral,3
+TKT-1072,2025-09-02T04:29:19Z,api returns 500 when hitting /v2/notifications endpoint intermittently,Technical,Negative,1
+TKT-1073,2026-04-25T16:40:16Z,the app keeps crashing every time i open the billing tab 😡 btw,Technical,Negative,5
+TKT-1074,2026-05-22T13:11:09Z,adding multi-language support would help our international team a lot ain't #greatservice,Feature_Request,Neutral,1
+TKT-1075,2025-08-25T20:15:46Z,my auto-renewal kicekd in even tho i turned it off in settings #refund #awful 😭 idk,Billing,Neutral,3
+TKT-1076,2026-03-23T18:57:38Z,any plans to support bulk export for billing? would save us hours ...,Feature_Request,Neutral,2
+TKT-1077,2026-08-06T02:01:21Z,noticed suspicious activity on my account from an IP in another country,Security,Negative,5
+TKT-1078,2026-07-20T22:57:26Z,THE INVOICE #70236 SHOWS AN EXTRA FEE I DONT RECOGNIZE <P> &NBSP; #AWFUL 😤 👍,Billing,Negative,2
+TKT-1079,2026-07-22T20:06:19Z,"cant login on chrome BUT works fien on firefox, weird ❌ PLS",Technical,Negative,3
+TKT-1080,2026-06-21T17:57:15Z,does the basic plan include profile access or is that a separate addon &amp; btw,Inquiry,Positive,5
+TKT-1081,2025-11-29T05:53:23Z,WOULD LOVE INTEGRATION WITH SLACK FOR BILLING ALERTS HTTPS://TINYURL.COM/TK134STATUS @HELP_DESK 👍,Feature_Request,Neutral,3
+TKT-1082,2026-05-18T03:49:44Z,can we get keyboard shortcuts for invite teammates? power users would appreciate it http://bit.ly/refund-950 @customercare,Feature_Request,Positive,2
+TKT-1083,2025-09-17T11:23:47Z,can i get an invoice emailed to accounting@mycompany.com for $149.99 &gt; @help_desk 🔥 ✅,Billing,Neutral,3
+TKT-1084,2026-04-16T13:22:39Z,getting error code 502 when i try to export data @CustomerCare #bug #broken 🤦,Technical,Negative,3
+TKT-1085,2026-08-08T12:42:58Z,API RETURNS 500 WHEN HITTING /V2/NOTIFICATIONS ENDPOINT INTERMITTENTLY,Technical,Negative,5
+TKT-1086,2026-07-09T17:29:52Z,the app keeps crashing every time i open the profile tab 😡,Technical,Neutral,2
+TKT-1087,2026-03-13T11:13:18Z,"hope you consider adding offline mode someday, huge win for us ???? 🙄 idk",Feature_Request,Neutral,2
+TKT-1088,2026-05-23T22:00:07Z,whats your data retention policy for deleted accounts couldn't've http://support.example.com/ticket/968 idk,Inquiry,Negative,2
+TKT-1089,2026-08-15T19:07:34Z,thanks,Security,Negative,4
+TKT-1090,2026-03-07T04:59:43Z,"I was charged $9.99 twice this month for my Starter subscription, can someone explain why !!!!!",Billing,Negative,3
+TKT-1091,2025-10-16T20:54:35Z,the invoice #27038 shows an extra fee i dont recognize https://bit.ly/3xR212fa,Billing,Negative,5
+TKT-1092,2026-07-12T20:43:38Z,"i think someone accessed my account, saw a login from an unknown device @CustomerCare",Security,Negative,4
+TKT-1093,2026-08-10T02:46:48Z,"HOPE you consider adding offline mode someday, huge win for US </p> &amp; @support_help tbh",Feature_Request,Neutral,1
+TKT-1094,2026-01-05T17:12:58Z,y'all the app keeps crasihng every time i open the analytics tab 😡 #refund,Technical,Negative,2
+TKT-1095,2026-08-03T19:12:09Z,"hi, quick question about compatibility with ios vs android !! idk",Inquiry,Positive,2
+TKT-1096,2026-07-21T20:57:12Z,,Inquiry,Neutral,3
+TKT-1097,2025-09-02T19:19:23Z,whats your data retention policy for deleted accounts,Inquiry,Negative,1
+TKT-1098,2026-04-04T23:01:29Z,requesting a refund for the Basic plan i cancelled last week #urgent #greatservice !!!!!,Billing,Positive,4
+TKT-1099,2026-05-30T21:18:28Z,"billing cycle is confusing, does it reset on the 1st or on signup date <br/> ...",Billing,Neutral,1
+TKT-1100,2026-07-22T06:50:14Z,"cant loign on chrome but works fine on firefox, weird #help btw",Technical,Negative,5
+TKT-1101,2025-09-17T06:43:40Z,my auto-renewal kicked in even tho i turned it off in settings w/o,Billing,Neutral,3
+TKT-1102,2026-01-04T16:45:38Z,"love that the new billing DASHBOARD finally SHOWS itemized charges, thank u @CustomerCare",Billing,Negative,3
+TKT-1103,2026-04-20T15:01:32Z,"2FA ISNT SENDING CODES TO MY PHONE ANYMORE, LOCKED OUT OF MY ACCOUNT",Security,Negative,5
+TKT-1104,2026-01-08T05:05:54Z,urgent!!! got an email saying my password was changed but i didnt do it </p> http://support.example.com/ticket/453,Security,Negative,4
+TKT-1105,2026-03-03T15:50:57Z,"u guys charged my card after i cancelled, pls fix asap <br/> @support_help",Billing,Neutral,2
+TKT-1106,2026-04-15T08:55:03Z,the invoice #11013 SHOWS an extra fee i dont recognize </div> #REFUND,Billing,Negative,3
+TKT-1107,2026-01-02T08:34:47Z,"hi, quick question about compatibility with ios vs android ... 🤦",Inquiry,Negative,2
+TKT-1108,2025-10-23T00:07:51Z,my auto-renewal kicked in even tho i turned it off in settings,Billing,Neutral,4
+TKT-1109,2026-02-02T00:01:08Z,"the notifications widget is completely blank on my end, see screenshot </p> ???? ✅",Technical,Neutral,2
+TKT-1110,2025-10-31T10:16:20Z,"cant login on chrome but wokrs fine on firefox, weird",Technical,Negative,5
+TKT-1111,2026-01-28T06:12:53Z,is there a student discount available for Pro @support_help asap,Inquiry,Positive,1
+TKT-1112,2025-10-14T14:18:56Z,shouldn't've requesting to enable 2FA but the QR code wont scan,Security,Negative,5
+TKT-1113,2026-03-08T17:51:37Z,found a bug where billing duplicates entries after refresh #broken ... pls,Technical,Negative,5
+TKT-1114,2026-08-12T21:04:40Z,why did my bill jump from $29.00 to $99.00 without any notice??? &lt; !!,Billing,Negative,4
+TKT-1115,2025-11-12T03:24:56Z,does the Starter plan include dashboard access or is that a separate addon ❌ 😤,Inquiry,Neutral,2
+TKT-1116,2026-04-02T08:10:38Z,"2fa isnt sending codes to my phone anymore, locked out of my account #awful",Security,Negative,4
+TKT-1117,2026-03-05T16:56:27Z,just curious what the difference is between Premium and THE ENTERPRISE tier,Inquiry,Positive,1
+TKT-1118,2025-12-27T11:24:20Z,is there a student discount available for Pro #greatservice 🙄 asap,Inquiry,Positive,1
+TKT-1119,2025-10-12T21:31:56Z,"data breach news made me nervous, is MY personal info safe with U guys !!!!!",Security,Negative,3
+TKT-1120,2026-03-04T17:01:01Z,"dashbaord has been loading forever, been stuck on spinner for 10 mins !!",Technical,Negative,3
+TKT-1121,2026-06-08T01:28:08Z,"billing cycle is confusing, does it reset on the 1st or on signup date http://support.example.com/ticket/520 @help_desk",Billing,Neutral,1
+TKT-1122,2025-12-07T05:56:10Z,"dashboard has been loading forever, been stuck on spinner for 10 mins &lt; 🤦 rn",Technical,Negative,4
+TKT-1123,2026-06-06T09:22:29Z,"gonna can you force logout all sessions, i think my account was compromised",Security,Negative,4
+TKT-1124,2026-07-28T01:41:07Z,"cant login on chrome but works fine on firefox, weird </div>",Technical,Negative,2
+TKT-1125,2026-02-26T09:54:38Z,ANY PLANS TO SUPPORT BULK EPXORT FOR SEARCH? WOULD SAVE US HOURS &GT; PLS,Feature_Request,Neutral,3
+TKT-1126,2026-08-24T01:19:58Z,GETTING ERROR CODE E1042 WHEN I TRY TO UPDATE SETTINGS </DIV> HTTPS://TINYURL.COM/TK559STATUS #HELP,Technical,Negative,5
+TKT-1127,2026-02-23T16:15:42Z,urgent!!! got an email saying my password was changed but i didnt do it <div> <br/>,Security,Negative,5
+TKT-1128,2026-06-11T14:05:56Z,feature idea - scheduled reports for search sent weekly via email 👍,Feature_Request,Negative,2
+TKT-1129,2026-03-28T02:35:50Z,"shouldn't've i think someone accessed my account, saw a login from an unknown device </p> </p>",Security,Negative,4
+TKT-1130,2026-05-16T15:54:32Z,"I was charged $99.99 twice this month for my Team subscription, can someone explain why <div> http://bit.ly/refund-236 😡 btw",Billing,Positive,3
+TKT-1131,2026-02-05T12:25:53Z,requesting a  refund for the team plan i cancelled last month rn,Billing,Neutral,4
+TKT-1132,2025-12-08T10:11:46Z,"I was charged $149.00 twice this month  for my Premium subscription, can someone explain why !!!!! w/o",Billing,Negative,4
+TKT-1133,2026-03-11T05:03:21Z,the app keeps crashing every time i open the notifications tab 😡 #bug 🙄,Technical,Neutral,5
+TKT-1134,2026-07-27T01:43:52Z,wanted to know if notifications works offline or requires internet !!!!!,Inquiry,Neutral,2
+TKT-1135,2025-09-05T21:01:18Z,"phishing email pretending to be your support team, reporting it here <p> btw",Security,Negative,3
+TKT-1136,2026-05-22T04:46:37Z,"phishing email pretending to be your support team, reporting it here </div> @support_help 👍",Security,Negative,3
+TKT-1137,2025-09-11T13:46:58Z,requesting to enable 2FA but the QR code wont scan https://bit.ly/3xR795fa ?!?! 🙄 🙄,Security,Neutral,5
+TKT-1138,2026-08-13T05:50:39Z,any plans to support bulk export for export? would  save us hours <br/> </div>,Feature_Request,Neutral,2
+TKT-1139,2026-04-21T15:12:19Z,api returns 500 when hitting /v2/dashboard endpoint itnermittently http://support.example.com/ticket/562 !!!!!,Technical,Neutral,5
+TKT-1140,2026-03-15T06:34:35Z,suggestion: let us customize the repotrs dashboard layout https://bit.ly/3xr912fa,Feature_Request,Positive,1
+TKT-1141,2025-09-13T03:17:46Z,"dashboard has been loading forever, been stuck on spinner for 10 mins !!",Technical,Negative,2
+TKT-1142,2026-04-04T12:57:16Z,any plans to support bulk export for integrations? would save us hours http://bit.ly/refund-757 🔥,Feature_Request,Negative,1
+TKT-1143,2026-03-07T20:22:31Z,api returns 500 when hitting /v2/billing endpoint intermittently ain't </p> @CustomerCare ... 👍,Technical,Negative,4
+TKT-1144,2025-12-08T15:56:42Z,NOTICED SUSPICIOUS ACTIVITY ON MY ACCOUNT FROM AN IP IN ANOTHER COUNTRY &NBSP; !! TBH,Security,Negative,4
+TKT-1145,2026-05-17T04:49:40Z,REQUESTING A REFUND FOR THE TEAM PLAN I CANCELLED LAST QUARTER ???? 🔥,Billing,Neutral,2
+TKT-1146,2026-02-11T17:21:45Z,"notifications stopped working after the last update, tried reinstalling w/o luck y'all 😭",Technical,Negative,5
+TKT-1147,2025-12-28T19:33:27Z,my auto-renewal kicked in even tho i turned it off in settings @help_desk 🤦,Billing,Negative,4
+TKT-1148,2026-05-18T07:55:58Z,how many team members can i add on the Premium plan ...,Inquiry,Neutral,1
+TKT-1149,2025-09-05T15:54:49Z,"2fa isnt sending codes to my phone anymore, locked out of my account &lt; https://bit.ly/x3R881fa wouldn't've !!!!!",Security,Negative,5
+TKT-1150,2026-01-18T06:53:28Z,wanted to know if calendar works offline or requires internte @help_desk ❌,Inquiry,Positive,2
+TKT-1151,2026-07-17T03:23:06Z,WANTED TO KNOW IF CALENDAR WORKS OFFLINE OR REQUIRES INTERNET @HELP_DESK #BROKEN ✅,Inquiry,Neutral,3
+TKT-1152,2026-05-24T12:46:58Z,"data breach news made me nervous, is my personal info safe with u guys #urgent gonna",Security,Neutral,2
+TKT-1153,2026-05-08T16:48:54Z,REQUESTING A REFUND FOR THE STARTER PLAN I CANCELLED LAST QUARTER HTTPS://TINYURL.COM/TK612STATUS 😡,Billing,Negative,3
+TKT-1154,2026-02-15T03:58:57Z,is there a student discount available for Pro ?!?! gonna,Inquiry,Neutral,1
+TKT-1155,2025-10-11T07:05:28Z,feature idea - scheduled reports for billing sent weekly via email @support_help ?!?!,Feature_Request,Neutral,3
+TKT-1156,2025-12-11T09:11:53Z,"I was charged $49.99 twice this month for my Team subscription, can someone explain why  https://tinyurl.com/tk251status",Billing,Positive,4
+TKT-1157,2026-08-09T04:09:44Z,"I was charged $49.49 twice this month for my Basic subscription, can someone explain why",Billing,Negative,5
+TKT-1158,2026-07-27T16:02:46Z,"export to csv fails silently, no error msg no file https://tinyurl.com/tk638status ✅ 🙄 asap",Technical,Neutral,3
+TKT-1159,2026-06-09T07:15:37Z,downgraded to Starter but stlil being billed at the old rate #urgent,Billing,Negative,3
+TKT-1160,2026-07-30T02:39:26Z,requesting to enable 2FA but the QR code wont scan &lt; @CustomerCare #urgent #broken 😭,Security,Negative,5
+TKT-1161,2025-08-28T07:17:26Z,why did my bill jump from $29.00 to $79.00 without any notice??? ...,Billing,Negative,1
+TKT-1162,2026-05-05T17:31:52Z,FOUND A BUG WHERE SEARCH DUPLICATES ENTRIES AFTER REFRESH #BROKEN @CUSTOMERCARE 😡 AIN'T 🔥 RN,Technical,Negative,3
+TKT-1163,2026-08-08T07:23:53Z,"gonna 2fa isnt sending codes to my phone anymore, locked out of my account @help_desk 😭 😡",Security,Neutral,4
+TKT-1164,2025-11-23T14:38:48Z,"hi, quick questoin about compatibility with ios vs android",Inquiry,Neutral,1
+TKT-1165,2026-05-30T02:53:52Z,can we get keyboard shortcuts for invite teammates? power users would appreciate it </div> </p> @billing_team 😭,Feature_Request,Positive,3
+TKT-1166,2026-01-23T12:25:51Z,getting error code 404 when i try to sync calenadr 😭,Technical,Negative,5
+TKT-1167,2026-03-30T10:41:03Z,"y'all pls add an undo button, lost an hour of work yesterday",Feature_Request,Neutral,2
+TKT-1168,2025-12-20T16:04:16Z,the invoice #53204 shows an extra fee i dont recognize,Billing,Negative,2
+TKT-1169,2026-08-06T02:22:11Z,"u guys charged my card after i cancelled, pls fix asap #awful",Billing,Neutral,3
+TKT-1170,2025-09-08T06:48:33Z,found a bug where reports duplicates entries after refresh #broken gonna,Technical,Neutral,5
+TKT-1171,2026-05-15T00:07:27Z,"love that the new billing dashboard finally shows itemized charges, thank u ???? 😤 rn",Billing,Negative,5
+TKT-1172,2026-06-07T11:21:42Z,"love that the new billing dashboard finally SHOWS ITEMIZED charges, thank u",Billing,Negative,3
+TKT-1173,2026-08-18T09:13:31Z,juts curious what the difference is between Basic and the enterprise tier https://tinyurl.com/tk567status 🤦,Inquiry,Neutral,3
+TKT-1174,2026-04-30T18:02:42Z,couldn't've found a bug where analytics duplicates entries after refresh #broken ... 🔥,Technical,Negative,4
+TKT-1175,2026-02-17T01:42:08Z,ADDING MULTI-LANGUAGE SUPPORT WOULD HELP OUR INTERNATIONAL TEAM A LOT &GT; @BILLING_TEAM,Feature_Request,Neutral,1
+TKT-1176,2026-07-11T03:17:11Z,"hi, quick question about compatibility with ios vs android <br/> <br/> http://bit.ly/refund-574 !!",Inquiry,Positive,3
+TKT-1177,2026-07-10T04:42:35Z,"EXPORT TO CSV FAILS SILENTLY, NO ERROR MSG NO FILE PLS",Technical,Negative,2
+TKT-1178,2026-06-01T15:34:34Z,my account got locked after multiple failed login attempts that werent me 😡,Security,Negative,5
+TKT-1179,2026-06-02T18:12:10Z,does the Basic plan include export access or is THAT a separate ADDON !!,Inquiry,Neutral,2
+TKT-1180,2026-03-08T22:23:28Z,"love that the new billing dashboard finally shows itemized charges, thank u !!!!!",Billing,Negative,2
+TKT-1181,2025-08-27T10:29:16Z,"export to csv fails silently, no error msg no file ?!?! 👍",Technical,Negative,5
+TKT-1182,2025-11-03T14:39:20Z,refund,Inquiry,Positive,2
+TKT-1183,2026-03-07T21:55:37Z,"hope you consider adding offline mode someady, huge win for us",Feature_Request,Neutral,2
+TKT-1184,2026-01-24T10:57:57Z,"export to csv fails silently, no error msg no file",Technical,Negative,3
+TKT-1185,2026-08-13T22:14:01Z,"dashboard has been loading forever, been stuck on spinner for 10 mins idk",Technical,Negative,5
+TKT-1186,2026-05-26T03:46:11Z,"cant login on chrome but works fine on firefox, weird &amp; @billing_team",Technical,Neutral,5
+TKT-1187,2025-11-11T11:11:41Z,downgraded to Starter but still being billed at the old rate <p> <p>  🔥,Billing,Negative,5
+TKT-1188,2026-06-22T11:47:32Z,"phishing email pretending to be your support team, reporting it here ain't &gt; &nbsp; @customercare",Security,Negative,5
+TKT-1189,2025-12-13T18:44:54Z,"someone changed my recovery email without my permission, need help asap http://bit.ly/refund-273 #refund",Security,Negative,5
+TKT-1190,2025-10-05T06:52:37Z,can i get an invoice emailed to accounting@mycompany.com for $12.49 #bug #refund !!!!! pls,Billing,Negative,3
+TKT-1191,2026-02-09T09:23:23Z,does the Basic plan include profile access or is that a separate addon </p>,Inquiry,Positive,3
+TKT-1192,2026-08-02T05:36:09Z,it would be great if you could add dark mode to the search page couldn't've #awful #bug pls,Feature_Request,Positive,1
+TKT-1193,2026-01-19T03:20:55Z,"dashboard has been loading forever, been stuck on spinner for 10 mins https://tinyurl.com/tk678status",Technical,Negative,3
+TKT-1194,2026-03-13T15:06:21Z,would love integration with slack for notifications alerts ????,Feature_Request,Negative,3
+TKT-1195,2026-01-22T23:50:28Z,"sync between mobile and desktop is broken, changes dont show up",Technical,Neutral,5
+TKT-1196,2026-03-10T02:51:38Z,"notifications stopped working after the last update, tried reinstalling w/o luck </div> http://bit.ly/refund-161 💀 asap",Technical,Negative,3
+TKT-1197,2026-06-06T02:47:32Z,getting error cdoe E1042 when i try to upload files </div> <div> http://bit.ly/refund-154 🔥 ✅ idk,Technical,Negative,4
+TKT-1198,2025-08-31T16:49:02Z,feature idea - scheduled reports for profile sent weekly via email shouldn't've </p>,Feature_Request,Neutral,5
+TKT-1199,2025-09-05T09:17:49Z,,Billing,Negative,4
+TKT-1200,2025-12-10T09:30:31Z,"BILLING cycle IS confusing, does it reset on the 1st or on signup date https://bit.ly/3xR857fa ?!?! btw",Billing,Negative,4
+TKT-1201,2026-08-03T02:03:27Z,CAN WE GET KEYBOARD SHORTCUTS FOR GENERATE REPORTS? POWRE USERS WOULD APPRECIATE IT,Feature_Request,Neutral,2
+TKT-1202,2026-05-27T19:29:27Z,why did my bill jump from $9.00 to $79.00 without any notice??? http://support.example.com/ticket/842,Billing,Negative,2
+TKT-1203,2026-07-01T20:11:12Z,whats your data retention policy for deleted accounts </div> <div> 👍,Inquiry,Neutral,1
+TKT-1204,2026-01-27T06:45:57Z,my auto-renewal kicked in even tho i utrned it off in settings &amp;,Billing,Negative,4
+TKT-1205,2026-01-15T00:52:35Z,,Billing,Neutral,1
+TKT-1206,2026-02-05T08:38:08Z,"I was charged $29.99 twice this month for my Premium subscription, can  someone explain why",Billing,Negative,4
+TKT-1207,2026-01-20T05:32:10Z,"sync between mobile and DESKTOP is broken, changes dont show up @billing_team #HELP !!!!!",Technical,Negative,2
+TKT-1208,2025-09-12T14:26:13Z,why,Billing,Neutral,2
+TKT-1209,2026-04-03T20:24:11Z,"phishing email pretending to be your support team, reporting it here http://bit.ly/refund-951 pls",Security,Negative,5
+TKT-1210,2025-08-30T05:03:32Z,MY ACCOUNT GOT LOCKED AFTER MULTIPLE FAILED LOGIN ATTEMPTS THAT WERENT ME &GT;,Security,Negative,1
+TKT-1211,2026-05-26T16:19:53Z,whats the typical response time for support tickets like this one ???? 🔥,Inquiry,Positive,2
+TKT-1212,2026-04-10T21:54:06Z,"cant login on chrome but works fine on firefox, weird @support_help",Technical,Negative,3
+TKT-1213,2026-01-14T19:43:42Z,api returns 500 when hitting /v2/profile endpoint intermittently !!,Technical,Negative,2
+TKT-1214,2025-10-18T06:56:56Z,is there a STUDENT discount available for Premium </DIV> &lt; ...,Inquiry,Neutral,1
+TKT-1215,2026-01-01T04:44:26Z,CAN I GET AN INVOICE EMAILED TO ACCOUNTING@MYCOMPANY.COM FOR $19.99 🔥,Billing,Negative,3
+TKT-1216,2026-04-26T10:17:30Z,"cant login on chrome but works fine on firefox, weird shouldn't've http://bit.ly/refund-673 idk",Technical,Neutral,2
+TKT-1217,2025-10-21T20:02:14Z,requesting a refund for the enterprise plan i cancelled last week https://tinyurl.com/tk498status #broken,Billing,Negative,3
+TKT-1218,2026-01-18T22:26:46Z,getting error code 404 when i try to export data https://tinyurl.com/tk640status @help_desk afaik,Technical,Neutral,2
+TKT-1219,2025-12-15T23:06:28Z,"GONNA BILLING CYLCE IS CONFUSING, DOES IT RESET ON THE 1ST OR ON SIGNUP DATE",Billing,Neutral,1
+TKT-1220,2026-02-20T23:22:15Z,"I have been a loyal customer for over three years now and honestly this is the first time I have felt the need to write such a long message, but the situation has genuinely gotten out of hand and I dont know where else to turn.
+
+It started about two weeks ago when I noticed a discrepancy in my monthly invoice, and when I reached out to support the first time I was told it was a one-off glitch that would resolve itself within 48 hours, which it did not.
+
+Since then I have contacted the help desk no fewer than five separate times, each time being passed to a different representative who had no context on my previous conversations, forcing me to re-explain the entire situation from scratch every single time, which is exhausting and honestly disrespectful of my time as a paying customer.
+
+At this point I am requesting a full audit of my account, a credit for the affected billing periods, and some kind of concrete timeline for when the sync issue will actually be fixed, because vague reassurances are no longer acceptable to me or to my team who depend on this tool daily. #help ✅",Inquiry,Positive,2
+TKT-1221,2026-08-03T20:32:21Z,why,Billing,Negative,5
+TKT-1222,2026-07-03T06:12:07Z,"notifications stopped working after the last update, tried reinstalling w/o luck 👍 😤",Technical,Neutral,1
+TKT-1223,2025-12-30T04:22:13Z,do you support integration with google workspace &am;p &gt; shouldn't've https://tinyurl.com/tk518status,Inquiry,Neutral,1
+TKT-1224,2026-05-14T15:12:22Z,"notifications stopped working after the last update, tried reinstalling w/o luck @billing_team 🤦",Technical,Negative,5
+TKT-1225,2026-07-19T17:14:23Z,can i get an invoice emailed to accounting@mycompany.com for $49.49 rn,Billing,Neutral,5
+TKT-1226,2025-11-05T23:39:14Z,tryna is customer suppotr available 24/7 or only business hours #greatservice ???? ❌ idk,Inquiry,Neutral,4
+TKT-1227,2026-03-03T14:00:24Z,"cant login on chrome but works fine on firefox, weird @help_desk",Technical,Negative,3
+TKT-1228,2026-02-11T06:30:38Z,"notifications stopped working after the last update, tried reinstalling w/o luck gonna &gt; <br/> http://bit.ly/refund-987",Technical,Neutral,4
+TKT-1229,2026-01-25T12:41:22Z,would loev integration with slack for reports alerts #urgent ✅ afaik,Feature_Request,Neutral,4
+TKT-1230,2026-01-18T10:47:34Z,WHY DID MY BILL JUMP FROM $29.00 TO $79.00 WITHOUT ANY NOTICE??? #BROKEN TRYNA ???? ❌,Billing,Negative,5
+TKT-1231,2026-01-16T02:20:10Z,"hi, quick question about compatibility with ios vs android !! 👍",Inquiry,Neutral,3
+TKT-1232,2026-02-15T19:11:46Z,"the profile widget is completely blank on my  end, see screenshot shouldn't've </div> u",Technical,Negative,3
+TKT-1233,2026-02-25T14:26:43Z,"sync between mobile and desktop is broken, changes dont show up",Technical,Negative,4
+TKT-1234,2026-07-06T12:25:03Z,"SYNC BETWEEN MOBILE AND DESKTOP IS BROKEN, CHANGES DONT SHOW UP HTTP://SUPPORT.EXAMPLE.COM/TICKET/318 ?!?!",Technical,Negative,2
+TKT-1235,2025-09-22T03:34:19Z,FEATURE IDEA - SCHEDULED REPORTS FOR ANALYTICS SENT WEEKLY VIA EMAIL !!!!! RN,Feature_Request,Positive,2
+TKT-1236,2026-07-28T00:03:27Z,my auto-renewal kicked in even tho i turned it off in settings </div>,Billing,Negative,4
+TKT-1237,2026-07-07T03:03:45Z,"pls add an undo button, lost an hour of work yesterday </div> @billing_team 🤦 rn",Feature_Request,Positive,1
+TKT-1238,2025-10-08T02:50:17Z,just curious what the difference is between Premium and the enterprise tier #awful 🔥 💀,Inquiry,Neutral,2
+TKT-1239,2026-04-14T23:15:40Z,whats the typical RESPONSE time for support TICKETS like this one 💀 ❌,Inquiry,Positive,2
+TKT-1240,2026-08-17T14:59:57Z,"someone changed my recovery email without my permission, need help asap </p> </div> ❌",Security,Negative,5
+TKT-1241,2026-02-04T05:00:53Z,getting error code E1042 when i try to update settings,Technical,Negative,5
+TKT-1242,2026-06-09T14:45:32Z,"hope you consider adding offline mode someday, huge win for us @CustomerCare",Feature_Request,Neutral,1
+TKT-1243,2026-08-24T02:00:23Z,"2fa isnt sending codes to my phone anymore, locked out of my account",Security,Negative,5
+TKT-1244,2026-01-14T12:22:01Z,shouldn't've why did my bill jump from $29.00 to $49.00 without any notice??? @support_help btw,Billing,Negative,4
+TKT-1245,2026-08-07T08:56:05Z,,Billing,Negative,2
+TKT-1246,2025-12-10T12:58:18Z,"can you force logout all sessions, i think my account was compromised &nbsp; </p> ???? 😭",Security,Neutral,4
+TKT-1247,2025-10-13T16:57:38Z,feature IDEA - scheduled REPORTS for profile sent weekly via email,Feature_Request,Positive,2
+TKT-1248,2025-09-03T22:54:37Z,whats the typical response time for spuport tickets like this one #bug 🙄,Inquiry,Neutral,2
+TKT-1249,2025-11-18T14:25:40Z,pls respond,Security,Negative,5
+TKT-1250,2025-09-24T18:16:22Z,does the Pro plan include notifications access or is that a separate addon 😭 🔥,Inquiry,Positive,2
+TKT-1251,2026-03-18T10:12:35Z,GETTING ERROR CODE TIMEOUT_ERR WHEN I TRY TO GENERATE REPORTS &NBSP; HTTP://BIT.LY/REFUND-435 @SUPPORT_HELP !! ❌,Technical,Neutral,4
+TKT-1252,2025-12-14T20:33:58Z,"dashboard has been loading forever, been stuck on spinner for 10 mins",Technical,Neutral,3
+TKT-1253,2026-06-16T12:39:40Z,"I really do want to keep using your product because when it works, it works well, and I have recommended it to several colleagues in the past, but my patience is wearing thin and I need to see real action soon or we will have to start evaluating alternatives, which would be a shame after all this time.
+
+It started about two weeks ago when I noticed a discrepancy in my monthly invoice, and when I reached out to support the first time I was told it was a one-off glitch that would resolve itself within 48 hours, which it did not.
+
+At this point I am requesting a full audit of my account, a credit for the affected billing periods, and some kind of concrete timeline for when the sync issue will actually be fixed, because vague reassurances are no longer acceptable to me or to my team who depend on this tool daily.
+
+I have been a loyal customer for over three years now and honestly this is the first time I have felt the need to write such a long message, but the situation has genuinely gotten out of hand and I dont know where else to turn.
+
+I understand that bugs happen and that no software is perfect, but what really concerns me is the lack of communication and the feeling that these issues are not being taken seriously internally, especially given how much we pay annually for the enterprise tier of this product. #broken 💀",Billing,Negative,4
+TKT-1254,2026-01-22T05:41:40Z,downgraded to premium but still being billed at the old rate #awful ... 🔥,Billing,Negative,2
+TKT-1255,2026-05-08T18:00:00Z,the invoice #22193 shows an extra fee i dont recognize https://tinyurl.com/tk817status 🙄,Billing,Neutral,2
+TKT-1256,2026-03-24T02:56:44Z,why did my bill jump from $29.00 to $59.00 without any notice???,Billing,Neutral,3
+TKT-1257,2026-08-05T05:05:32Z,"2FA ISNT SENDING CODES TO MY PHONE ANYMORE, LOCKED OUT OF MY ACCOUNT HTTP://SUPPORT.EXAMPLE.COM/TICKET/307 @CUSTOMERCARE PLS",Security,Neutral,4
+TKT-1258,2026-02-07T04:25:53Z,y'all requesting to enable 2FA but the QR code wont scan &nbsp; <div> w/o,Security,Negative,4
+TKT-1259,2026-03-17T07:46:06Z,"someone changed my recovery email without my permission, need help asap",Security,Negative,5
+TKT-1260,2025-10-18T18:43:02Z,found a bug where profile duplicates entries after refresh #broken,Technical,Negative,5
+TKT-1261,2026-05-23T05:49:15Z,urgent!!! got an email saying my password was changed but i didnt do it &nbsp; <div>  #broken ???? idk,Security,Negative,4
+TKT-1262,2026-03-13T18:39:55Z,urgent!!! got an email saying MY password was changed but i didnt do IT #awful ✅ couldn't've,Security,Negative,4
+TKT-1263,2025-12-26T13:57:30Z,suggestion: let us customize the integrations dashboard layout 💀 w/o,Feature_Request,Negative,4
+TKT-1264,2026-06-03T23:37:52Z,"hope you consider adding offline mode someday, huge win for us </p> &amp; !! 😡",Feature_Request,Negative,4
+TKT-1265,2026-05-17T06:43:19Z,"love taht the new billing dashboard finally shows itemized charges, thank u &lt; &amp; http://support.example.com/ticket/930 w/o",Billing,Neutral,2
+TKT-1266,2026-03-20T08:44:42Z,"notifications stopped working after the last update, tried reinstalling w/o luck 😡",Technical,Negative,3
+TKT-1267,2026-01-09T22:18:21Z,would love integration with slack for calendar alerts ...,Feature_Request,Neutral,2
+TKT-1268,2026-01-15T20:31:47Z,DOES THE STARTER PLAN INCLUDE SEARCH ACCESS OR IS THAT A SEPARATE ADDON ?!?!,Inquiry,Neutral,2
+TKT-1269,2026-03-18T04:23:56Z,"i think someone accessed my account, saw a login from an uknnown device </div> 🙄",Security,Neutral,4
+TKT-1270,2026-07-12T21:55:32Z,how many TEAM members can I add on the Basic plan https://tinyurl.com/tk700status,Inquiry,Neutral,1
+TKT-1271,2025-10-18T05:47:59Z,gonna is THERE a STUDENT discount available for Team 🙄 asap,Inquiry,Positive,1
+TKT-1272,2025-12-10T21:40:37Z,refund,Feature_Request,Neutral,2
+TKT-1273,2025-11-01T03:14:43Z,does the Pro plan include dashboard access or is that a separate addon 🔥,Inquiry,Neutral,3
+TKT-1274,2025-10-12T13:14:07Z,"sync between mobile and desktop is broken, changes dont show up #awful btw",Technical,Negative,3
+TKT-1275,2026-04-21T05:58:45Z,"can you force logout all sessions, i think my account was compromised <p> &gt; https://bit.ly/3xR523fa #bug ?!?! 🙄",Security,Negative,3
+TKT-1276,2025-12-07T08:04:11Z,why did MY bill jump from $29.00 to $59.00 without any notice??? http://bit.ly/refund-367 ????,Billing,Negative,5
+TKT-1277,2026-06-28T18:57:37Z,getting error code E1042 when i try to invite teammates </div> http://support.example.com/ticket/203 @help_desk !!!!! 💀 afaik,Technical,Neutral,5
+TKT-1278,2026-05-31T06:45:45Z,api RETURNS 500 when hitting /v2/notifications ENDPOINT intermittently ❌ asap,Technical,Neutral,3
+TKT-1279,2026-04-23T13:48:04Z,"u guys charged my crad after i cancelled, pls fix asap #urgent ???? ❌ pls",Billing,Negative,3
+TKT-1280,2026-01-30T08:27:24Z,can we get keyboard shortcuts for reset password? power users would appreciate it <br/>,Feature_Request,Positive,2
+TKT-1281,2025-09-28T07:51:53Z,adding multi-language support would help our international team a lot https://tinyurl.com/tk874status,Feature_Request,Neutral,2
+TKT-1282,2025-09-21T16:32:39Z,IT WOULD BE GREAT IF YOU COULD ADD DARK MODE TO THE DASHBOARD PAGE,Feature_Request,Positive,1
+TKT-1283,2025-09-11T09:32:51Z,the app keeps crashing every time i open the reports tab 😡 https://bit.ly/3xR229fa #broken ?!?! pls,Technical,Negative,5
+TKT-1284,2026-03-24T23:27:49Z,my auto-renewal kicked in EVEN tho i turned IT off in settings 😤,Billing,Positive,2
+TKT-1285,2026-01-11T09:51:41Z,can i get an invoice emailed to accounting@mycompany.com for $149.00,Billing,Neutral,2
+TKT-1286,2025-12-27T03:10:17Z,any plans to support bulk export for export? would save us hours <p>,Feature_Request,Positive,3
+TKT-1287,2026-01-21T05:14:42Z,WANTED TO KNOW IF NOTIFICATIONS WORKS OFFLINE OR REQUIRES INTERNET 💀,Inquiry,Positive,2
+TKT-1288,2026-01-08T22:33:48Z,"y'all the profile widget is completely blank ON my end, see SCREENSHOT <div>",Technical,Negative,4
+TKT-1289,2026-08-13T08:40:57Z,"wouldn't've phishing email pretending to be your support team, reporting it here </p> ...",Security,Negative,4
+TKT-1290,2026-05-14T15:42:14Z,JUST CURIOUS WHAT THE DIFFERENCE IS BETWEEN PRO AND THE ENTERPRISE TIER <BR/> &AMP;,Inquiry,Positive,2
+TKT-1291,2026-01-13T18:20:13Z,does the Premium plan  include notifications access or is that a separate addon shouldn't've http://support.example.com/ticket/347 rn,Inquiry,Neutral,3
+TKT-1292,2026-07-26T02:01:28Z,requesting to enable 2FA but the QR code wont scan @support_help !!!!! 🤦 idk,Security,Negative,5
+TKT-1293,2025-11-23T16:37:22Z,the invoice #99417 shows an extra fee i dont recongize ain't </div> #help ????,Billing,Positive,3
+TKT-1294,2026-08-19T10:36:32Z,FOUND A BUG WHERE EXPORT DUPLICATES ENTRIES AFTER REFRESH #BROKEN WOULDN'T'VE !!,Technical,Neutral,3
+TKT-1295,2026-06-23T09:31:55Z,"cant login on chrome but works fine on firefox, weird",Technical,Negative,4
+TKT-1296,2025-11-05T07:02:37Z,found a bug where calendar duplicates entries after refresh #broken @support_help #awful ❌,Technical,Neutral,2
+TKT-1297,2026-02-19T00:46:51Z,found a bug where dashboard duplicates entries after refresh #broken ❌ 🙄,Technical,Negative,5
+TKT-1298,2026-08-22T11:34:15Z,"sync between mobile and DESKTOP is broken, changes dont show up GONNA https://bit.ly/3xR796fa pls",Technical,Negative,3
+TKT-1299,2025-11-02T05:28:03Z,"shouldn't've export to csv fails silently, no error msg no file idk",Technical,Negative,4
+TKT-1300,2025-09-15T23:00:28Z,requesting a public api so we can automate generate reports @billing_team,Feature_Request,Neutral,3
+TKT-1301,2026-01-11T04:53:59Z,requesting a refund for the team plan i cancelled last month &nbsp; r#efund !!!!! asap,Billing,Neutral,3
+TKT-1302,2026-02-19T07:19:11Z,is customer support available 24/7 or only business hours,Inquiry,Positive,1
+TKT-1303,2025-12-28T14:43:59Z,"LOVE THAT THE NEW BLILING DASHBOARD FINALLY SHOWS ITEMIZED CHARGES, THANK U ...",Billing,Negative,4
+TKT-1304,2026-03-04T05:21:55Z,"hope you consider adding offline mode someday,  huge win for us http://bit.ly/refund-544 #awful !!!!!",Feature_Request,Positive,2
+TKT-1305,2026-04-30T09:18:10Z,"the reports widget is completely blank on my end, see screenshot 😡",Technical,Negative,5
+TKT-1306,2026-06-20T12:10:49Z,"2FA ISNT SENDING CODES TO MY PHONE ANYMORE, LOCKED OUT OF MY ACCOUNT @SUPPORT_HELP",Security,Neutral,5
+TKT-1307,2026-04-11T10:57:27Z,"I was charged $9.49 twice this month for my Enterprise subscription, can someone explain why #awful #refund 💀 😡 w/o",Billing,Negative,2
+TKT-1308,2026-06-17T13:01:39Z,why did my bill jump from $19.00 to $59.00 without any notice??? pls,Billing,Neutral,1
+TKT-1309,2026-08-10T02:17:22Z,"It started about two weeks ago when I noticed a discrepancy in my monthly invoice, and when I reached out to support the first time I was told it was a one-off glitch that would resolve itself within 48 hours, which it did not.
+
+I understand that bugs happen and that no software is perfect, but what really concerns me is the lack of communication and the feeling that these issues are not being taken seriously internally, especially given how much we pay annually for the enterprise tier of this product.
+
+I really do want to keep using your product because when it works, it works well, and I have recommended it to several colleagues in the past, but my patience is wearing thin and I need to see real action soon or we will have to start evaluating alternatives, which would be a shame after all this time.
+
+Since then I have contacted the help desk no fewer than five separate times, each time being passed to a different representative who had no context on my previous conversations, forcing me to re-explain the entire situation from scratch every single time, which is exhausting and honestly disrespectful of my time as a paying customer. #greatservice 😤",Technical,Negative,5
+TKT-1310,2026-03-10T08:18:55Z,"DASHBOARD HAS BEEN LOADING FOREVER, BEEN STUCK ON SPINNER FOR 10 MINS <P> 🙄 💀 U",Technical,Negative,4
+TKT-1311,2026-03-26T02:25:38Z,getting error code 502 when i try to sync calendar <div> &nbsp; ain't 💀,Technical,Negative,3
+TKT-1312,2026-05-30T03:10:50Z,tryna does the premium plan include analytics access or is that a separate addon ????,Inquiry,Negative,2
+TKT-1313,2025-10-18T04:56:08Z,is there a student discount available for Team ✅,Inquiry,Positive,1
+TKT-1314,2026-03-27T10:57:28Z,CAN I GET AN INVOICE EMAILED TO ACCOUNTING@MYCOMPANY.COM FOR $19.99 #BROKEN #GREATSERVICE,Billing,Negative,3
+TKT-1315,2026-03-26T21:15:15Z,"someone changed my recovery email without my permission, need help asap",Security,Negative,5
+TKT-1316,2026-07-23T12:55:08Z,"2fa isnt sending codes to my phone anymore, locked out of my account http://support.example.com/ticket/821 @CustomerCare",Security,Negative,3
+TKT-1317,2026-05-13T21:37:48Z,"love that the new billing dashboard finally shows itemized charges, thank u ✅ asap",Billing,Negative,1
+TKT-1318,2026-06-27T03:59:38Z,"DATA breach news made me nervous, is my PERSONAL info safe with u guys ?!?! btw",Security,Negative,2
+TKT-1319,2026-02-27T01:17:41Z,,Billing,Negative,4
+TKT-1320,2025-10-18T03:08:33Z,"HI, QUICK QUESTION ABOUT COMPATIBILITY WITH IOS VS ANDROID !! RN",Inquiry,Neutral,3
+TKT-1321,2026-03-19T13:39:39Z,CAN I GET AN INVOICE EMAILED TO ACCOUNTING@MYCOMPANY.COM FOR $29.99 😤 TBH,Billing,Neutral,3
+TKT-1322,2026-05-06T17:20:37Z,urgent!!! got an email saying my password was changed but i didnt do it http://support.example.com/ticket/936 💀,Security,Negative,4
+TKT-1323,2025-10-18T21:01:28Z,"cant login on chrome BUT works fine on firefox, weird 💀 u",Technical,Neutral,3
+TKT-1324,2026-08-24T05:00:12Z,"HOPE YOU CONSIDER ADDING OFFLINE MODE SOMEDAY, HUGE WIN FOR US AFAIK",Feature_Request,Positive,1
+TKT-1325,2025-10-11T13:13:23Z,whats the typical response time for support tickets like this one &gt; #broken,Inquiry,Positive,2
+TKT-1326,2026-05-05T17:16:03Z,"BILLING CYCLE IS CONFUSING, DOES IT RESET ON THE 1ST OR ON SIGNUP DATE <P> </P> HTTPS://BIT.LY/3XR808FA @CUSTOMERCARE 👍",Billing,Neutral,4
+TKT-1327,2026-03-12T05:40:34Z,whats the typical response time for support tickets like this one <p>,Inquiry,Neutral,2
+TKT-1328,2026-04-22T13:53:45Z,"sync between mobile and desktop is broken, changes dont show up &nbsp; http://bit.ly/refund-788 !!!!!",Technical,Neutral,3
+TKT-1329,2026-01-21T08:41:12Z,"pls add an undo button, lost an hour of work yesterday #help ✅",Feature_Request,Positive,2
+TKT-1330,2026-05-30T01:57:44Z,"hi, quick question about compatibility with ios vs android &amp; &nbsp; 👍 😭 ain't",Inquiry,Neutral,2
+TKT-1331,2026-07-15T20:07:27Z,"I was charged $99.99 twice this month for my Premium subscription, can someone explain why 😤",Billing,Negative,3
+TKT-1332,2026-03-17T08:20:45Z,api returns 500 when hitting /v2/notifications endpoint intermittently &lt; #help ???? 😡 ain't,Technical,Negative,4
+TKT-1333,2025-08-25T01:11:53Z,,Inquiry,Neutral,4
+TKT-1334,2025-10-12T10:23:59Z,"the export widget is completely blank on my end, see screenshot @support_help 👍 👍",Technical,Negative,3
+TKT-1335,2026-03-18T08:10:03Z,why did my bill jump from $19.00 to $79.00 without any notice???,Billing,Positive,3
+TKT-1336,2026-03-21T03:48:05Z,"love that the new billing dashboard finally shows itemized charges, thank u",Billing,Neutral,3
+TKT-1337,2025-11-10T07:25:16Z,do you support integration with google workspace ???? 😤 👍,Inquiry,Neutral,1
+TKT-1338,2026-03-21T07:30:13Z,api returns 500 when hitting /v2/calendar endpoint intermittently https://tinyurl.com/tk674status couldn't've pls,Technical,Negative,3
+TKT-1339,2026-01-06T11:29:28Z,CAN I GET AN INVOICE EMAILED TO ACCOUNTING@MYCOMPANY.COM FOR $12.49 !! 😭,Billing,Neutral,3
+TKT-1340,2025-12-14T08:37:30Z,"hope you consider adding offline mode someday, huge win for us <div> #broken 👍 tbh",Feature_Request,Neutral,2
+TKT-1341,2025-08-25T02:46:54Z,getting error code TIMEOUT_ERR when i try to invite teammates,Technical,Negative,4
+TKT-1342,2025-10-08T09:55:37Z,urgent!!! got an email saying my password was changed but i didnt do it </div> @help_desk,Security,Negative,5
+TKT-1343,2025-09-23T08:06:45Z,"notifications STOPPED working after the last update, tried REINSTALLING w/o luck ????",Technical,Negative,3
+TKT-1344,2025-11-10T12:37:27Z,the app keeps crashing every time i open the calendar tab 😡 #urgent ...,Technical,Negative,3
+TKT-1345,2025-11-12T07:09:55Z,"can you force logout all sessions, i think my account was comproimsed !!!!!",Security,Negative,4
+TKT-1346,2026-06-27T11:41:31Z,"hope you consider adding offline mode someday, huge win for us </div> <div> @support_help 😡",Feature_Request,Positive,1
+TKT-1347,2026-06-09T05:33:58Z,,Inquiry,Negative,4
+TKT-1348,2026-06-04T01:59:47Z,"export to csv fails silently, no error msg no file !! 👍",Technical,Neutral,3
+TKT-1349,2026-06-24T22:08:55Z,would love integration with slack for profile alerts <div> #urgent,Feature_Request,Neutral,2
+TKT-1350,2026-06-11T05:04:11Z,"can you force logout all sessions, i think my account was compromised",Security,Neutral,3
+TKT-1351,2026-03-19T18:45:13Z,"DASHBOARD HAS BEEN LOADING FOREVER, BEEN STUCK ON SPINNER FOR 10 MINS &LT; HTTP://BIT.LY/REFUND-538 !!!!!",Technical,Negative,1
+TKT-1352,2026-06-30T22:38:58Z,"dashboard has been loading forever, been stuck on spinner for 10 mins #bug ... w/o",Technical,Negative,3
+TKT-1353,2026-02-05T14:05:19Z,any plans to support bulk export for dashboard? would save us hours <div> <div> @support_help,Feature_Request,Neutral,1
+TKT-1354,2026-04-21T11:34:20Z,the app KEEPS crashing every time i open the SEARCH tab 😡 </p> https://tinyurl.com/tk769status !!!!! btw,Technical,Negative,5
+TKT-1355,2025-11-11T23:34:47Z,"I understand that bugs happen and that no software is perfect, but what really concerns me is the lack of communication and the feeling that these issues are not being taken seriously internally, especially given how much we pay annually for the enterprise tier of this product.
+
+I really do want to keep using your product because when it works, it works well, and I have recommended it to several colleagues in the past, but my patience is wearing thin and I need to see real action soon or we will have to start evaluating alternatives, which would be a shame after all this time.
+
+I have been a loyal customer for over three years now and honestly this is the first time I have felt the need to write such a long message, but the situation has genuinely gotten out of hand and I dont know where else to turn.
+
+On top of the billing issue, I have also been experiencing intermittent sync failures between the mobile app and the web dashboard, where changes made on one platform simply do not propagate to the other, sometimes for hours at a time, which has caused real problems for my team since we rely on this data being accurate and up to date at all times. #urgent 😤",Technical,Negative,3
+TKT-1356,2025-11-21T18:44:58Z,the app keeps crashing every time i open the reports tab 😡 asap,Technical,Negative,5
+TKT-1357,2026-03-13T07:17:33Z,can i get an invoice emailed to accounting@mycompany.com  for $19.00 https://bit.ly/3xR630fa 🙄,Billing,Neutral,3
+TKT-1358,2026-01-09T15:21:38Z,"the INTEGRATIONS widget is completely blank on my end, see SCREENSHOT https://bit.ly/3xR485fa afaik",Technical,Negative,4
+TKT-1359,2025-10-09T22:47:26Z,"hope you consider adding offline mode someday, huge win for us </p> 👍",Feature_Request,Positive,1
+TKT-1360,2025-12-27T16:36:26Z,the invoice #34498 shows an extra fee i dont recognize <div> &amp; afaik,Billing,Negative,2
+TKT-1361,2025-11-30T13:17:52Z,getting error code 403 when i try to export data ???? 👍 🤦 asap,Technical,Negative,2
+TKT-1362,2025-12-27T21:22:14Z,api returns 500 when hitting /v2/search endpoint intermittently <br/> http://bit.ly/refund-187 idk,Technical,Positive,4
+TKT-1363,2025-09-03T03:08:10Z,"the reports widget is completely blank on my end, see screenshot  #help ... 👍 🙄 rn",Technical,Negative,5
+TKT-1364,2026-05-27T01:32:52Z,whats your data retention policy for deleted accounts shouldn't've @CustomerCare !! 🔥 u,Inquiry,Negative,2
+TKT-1365,2026-07-05T23:33:16Z,"I understand that bugs happen and that no software is perfect, but what really concerns me is the lack of communication and the feeling that these issues are not being taken seriously internally, especially given how much we pay annually for the enterprise tier of this product.
+
+I have been a loyal customer for over three years now and honestly this is the first time I have felt the need to write such a long message, but the situation has genuinely gotten out of hand and I dont know where else to turn.
+
+At this point I am requesting a full audit of my account, a credit for the affected billing periods, and some kind of concrete timeline for when the sync issue will actually be fixed, because vague reassurances are no longer acceptable to me or to my team who depend on this tool daily.
+
+On top of the billing issue, I have also been experiencing intermittent sync failures between the mobile app and the web dashboard, where changes made on one platform simply do not propagate to the other, sometimes for hours at a time, which has caused real problems for my team since we rely on this data being accurate and up to date at all times.
+
+Since then I have contacted the help desk no fewer than five separate times, each time being passed to a different representative who had no context on my previous conversations, forcing me to re-explain the entire situation from scratch every single time, which is exhausting and honestly disrespectful of my time as a paying customer.",Billing,Neutral,2
+TKT-1366,2025-09-24T22:56:45Z,"sync between mobile and desktop is broken, changes dont show up HTTPS://TINYURL.COM/TK334STATUS @BILLING_TEAM ✅",Technical,Negative,5
+TKT-1367,2026-02-20T00:14:19Z,"billing cycle is ocnfusing, does it reset on the 1st or on signup date https://tinyurl.com/tk363status",Billing,Neutral,4
+TKT-1368,2025-12-30T03:57:46Z,hello,Feature_Request,Positive,3
+TKT-1369,2026-04-12T06:10:43Z,"i was charged $49.49 twice this month for my enterprise subscription, can someone explain why",Billing,Neutral,4
+TKT-1370,2026-06-21T01:23:32Z,"someone changed my recovery email without my permission, need help asap #greatservice 💀",Security,Negative,4
+TKT-1371,2025-11-19T01:01:04Z,"hope you consider adding offline mode someday, huge win for us https:/t/inyurl.com/tk853status 👍 🔥",Feature_Request,Negative,1
+TKT-1372,2026-05-14T11:12:04Z,"SYNC BETWEEN MOBILE AND DESKTOP IS BROKEN, CHANGES DONT SOHW UP #GREATSERVICE 🔥 👍",Technical,Negative,4
+TKT-1373,2026-07-02T18:19:22Z,can we get keyboard shortcuts for sync calendar? power users would appreciate it ...,Feature_Request,Negative,2
+TKT-1374,2026-05-15T08:57:50Z,"notifications stopped working after the last update, tried reinstalling w/o luck @support_help",Technical,Positive,5
+TKT-1375,2025-12-30T22:57:03Z,"hi, quick question about compatibility with ios vs android !!!!! 🔥",Inquiry,Negative,2
+TKT-1376,2025-10-26T17:28:25Z,"export to csv fails silently, no error msg no file <div> 🔥",Technical,Neutral,5
+TKT-1377,2026-05-30T15:01:28Z,"data breach news made me nervous, is my personal info safe with u guys",Security,Neutral,3
+TKT-1378,2025-12-16T09:45:16Z,my auto-renewal kicked in even tho i turned it off in settings http://bit.ly/refund-997 😤,Billing,Negative,2
+TKT-1379,2026-06-17T16:53:14Z,"SHOULDN'T'VE SOMEONE CHANGED MY RECOVERY EMAIL WITHOUT MY PERMISSION, NEED HELP ASAP HTTPS://TINYURL.COM/TK700STATUS",Security,Negative,2
+TKT-1380,2025-10-30T14:57:48Z,just curious what the difference is between premium and the enterprise tier ...,Inquiry,Neutral,1
+TKT-1381,2025-11-01T19:45:37Z,is customer support available 24/7 or only business hours 🤦 w/o,Inquiry,Neutral,4
+TKT-1382,2026-06-20T08:37:02Z,wtf,Security,Neutral,2
+TKT-1383,2025-12-17T22:38:00Z,couldn't've the invoice #44787 shows an extra fee i dont recognize &amp; @help_desk !!!!!,Billing,Neutral,4
+TKT-1384,2026-07-09T08:54:34Z,can i get an invoice emailed to accounting@mycompany.com for $49.00 http://bit.ly/refund-602 @CustomerCare,Billing,Negative,4
+TKT-1385,2025-11-25T15:49:03Z,api returns 500 when hitting /v2/search endpoint INTERMITTENTLY 🙄,Technical,Negative,3
+TKT-1386,2025-10-09T20:11:05Z,"At this point I am requesting a full audit of my account, a credit for the affected billing periods, and some kind of concrete timeline for when the sync issue will actually be fixed, because vague reassurances are no longer acceptable to me or to my team who depend on this tool daily.
+
+I understand that bugs happen and that no software is perfect, but what really concerns me is the lack of communication and the feeling that these issues are not being taken seriously internally, especially given how much we pay annually for the enterprise tier of this product.
+
+On top of the billing issue, I have also been experiencing intermittent sync failures between the mobile app and the web dashboard, where changes made on one platform simply do not propagate to the other, sometimes for hours at a time, which has caused real problems for my team since we rely on this data being accurate and up to date at all times.",Technical,Neutral,3
+TKT-1387,2026-01-21T22:44:30Z,"love that the new billing dashboard finally shows itemized charges, thank u http://bit.ly/refund-291 #help #urgent !!!!! w/o",Billing,Negative,3
+TKT-1388,2026-05-14T06:09:52Z,whats the typical response time for support tickets like this one ✅,Inquiry,Positive,1
+TKT-1389,2026-08-24T09:10:56Z,is there a student discount  available for basic,Inquiry,Neutral,2
+TKT-1390,2026-06-21T06:19:48Z,"2FA INST SENDING CODES TO MY PHONE ANYMORE, LOCKED OUT OF MY ACCOUNT @HELP_DESK ❌ 😭 W/O",Security,Negative,4
+TKT-1391,2026-06-15T01:07:55Z,is there a student discount available for Team #urgent,Inquiry,Positive,1
+TKT-1392,2025-12-06T23:10:56Z,"tryna can you force logout all sessions, i think my account was compromised",Security,Negative,5
+TKT-1393,2026-03-26T05:10:48Z,suggestion: let us customize the export dashboard  layout </div> !!!!!,Feature_Request,Neutral,2
+TKT-1394,2026-05-12T09:10:24Z,"someone changed my recovery email without my permission, need help asap #urgent w/o",Security,Negative,4
+TKT-1395,2025-11-17T08:52:13Z,MY AUTO-RENEWAL KICKED IN EVEN THO I TURNED IT OFF IN SETTINGS SHOULDN'T'VE &AMP; HTTP://BIT.LY/REFUND-861 @SUPPORT_HELP !!!!!,Billing,Neutral,3
+TKT-1396,2025-11-11T04:55:29Z,getting error code 403 WHEN i try to invite teammates http://support.example.com/ticket/770 #bug,Technical,Negative,3
+TKT-1397,2025-11-06T07:34:18Z,can i get an invoice emailed to accounting@mycompany.com for $99.00 <p> https://tinyurl.com/tk991status !!,Billing,Negative,3
+TKT-1398,2026-04-14T00:52:37Z,"hope you consider adding offline mode someday, huge win for us </p> 😭 btw",Feature_Request,Neutral,4
+TKT-1399,2025-11-17T03:59:20Z,just curious what the differecne is between Premium and the enterprise tier !!!!! btw,Inquiry,Neutral,1
+TKT-1400,2026-08-01T11:38:34Z,requesting to enable 2FA but the QR code wont scan @help_desk,Security,Negative,4
+TKT-1401,2025-10-27T20:21:00Z,"hi, quick question about compatibility with ios vs android https://tinyurl.com/tk740status @CustomerCare",Inquiry,Positive,1
+TKT-1402,2026-05-16T11:50:24Z,whats the typical response time for support tickets like this one </div>,Inquiry,Neutral,3
+TKT-1403,2026-07-31T07:38:39Z,why did my bill jmup from $29.00 to $99.00 without any notice??? couldn't've http://support.example.com/ticket/647 😡,Billing,Negative,5
+TKT-1404,2026-07-26T16:16:27Z,wanted to know if dashboard WORKS offline OR requires internet,Inquiry,Neutral,4
+TKT-1405,2026-06-04T05:07:43Z,can i get an invoice emailed to accounting@mycompany.com for $99.00 https://tinyurl.com/tk285status,Billing,Negative,4
+TKT-1406,2025-11-01T06:20:15Z,can we get keyboard shortcuts for reset password? power users would appreciate it <br/> &amp;,Feature_Request,Negative,3
+TKT-1407,2026-01-31T13:56:52Z,any plans to support bulk export for reports? would save us hours http://support.example.com/ticket/862 !!,Feature_Request,Neutral,3
+TKT-1408,2026-06-12T16:43:46Z,cancel,Technical,Negative,5
+TKT-1409,2025-10-20T12:38:01Z,"At this point I am requesting a full audit of my account, a credit for the affected billing periods, and some kind of concrete timeline for when the sync issue will actually be fixed, because vague reassurances are no longer acceptable to me or to my team who depend on this tool daily.
+
+Since then I have contacted the help desk no fewer than five separate times, each time being passed to a different representative who had no context on my previous conversations, forcing me to re-explain the entire situation from scratch every single time, which is exhausting and honestly disrespectful of my time as a paying customer.
+
+It started about two weeks ago when I noticed a discrepancy in my monthly invoice, and when I reached out to support the first time I was told it was a one-off glitch that would resolve itself within 48 hours, which it did not.
+
+I really do want to keep using your product because when it works, it works well, and I have recommended it to several colleagues in the past, but my patience is wearing thin and I need to see real action soon or we will have to start evaluating alternatives, which would be a shame after all this time. #broken 💀",Security,Neutral,4
+TKT-1410,2025-12-17T02:47:24Z,"It started about two weeks ago when I noticed a discrepancy in my monthly invoice, and when I reached out to support the first time I was told it was a one-off glitch that would resolve itself within 48 hours, which it did not.
+
+At this point I am requesting a full audit of my account, a credit for the affected billing periods, and some kind of concrete timeline for when the sync issue will actually be fixed, because vague reassurances are no longer acceptable to me or to my team who depend on this tool daily.
+
+On top of the billing issue, I have also been experiencing intermittent sync failures between the mobile app and the web dashboard, where changes made on one platform simply do not propagate to the other, sometimes for hours at a time, which has caused real problems for my team since we rely on this data being accurate and up to date at all times.",Technical,Negative,5
+TKT-1411,2026-05-08T07:01:36Z,"cant login on chrome but works fine on firefox, weird <p> #awful 🤦",Technical,Negative,4
+TKT-1412,2026-07-19T07:20:31Z,urgent!!! got an email saying my password was changed  but i didnt do it </div> </p> http://support.example.com/ticket/228,Security,Negative,5
+TKT-1413,2025-11-29T23:29:56Z,"data breach news made me nervous, is my personal info safe with u guys https://bit.ly/3xr356fa ???? ❌ ❌",Security,Negative,5
+TKT-1414,2025-12-07T11:08:40Z,"the integrations widget is completely blank on my end, see screenshot shouldn't've #refund #broken !!",Technical,Negative,3
+TKT-1415,2025-10-19T10:04:40Z,"u GUYS charged my card after i cancelled, pls fix ASAP @help_desk !! 💀",Billing,Negative,2
+TKT-1416,2026-05-10T20:39:52Z,DOWNGRADED TO STARTER BUT STILL BEING BILLED AT THE OLD RTAE,Billing,Negative,2
+TKT-1417,2025-11-25T08:44:15Z,api returns 500 when hitting /v2/analytics endpoint intermittently #broken ???? 🤦,Technical,Negative,3
+TKT-1418,2025-12-28T11:20:01Z,is cusotmer support available 24/7 or only business hours <br/> https://bit.ly/3xR771fa #bug,Inquiry,Neutral,2
+TKT-1419,2026-03-20T09:26:55Z,"i think someone ACCESSED my account, saw a LOGIN from an unknown device @support_help #greatservice",Security,Negative,3
+TKT-1420,2025-11-06T09:00:39Z,getting error code 502 when i try to invite teammates 👍,Technical,Positive,3
+TKT-1421,2025-12-24T22:28:58Z,api returns 500 when hitting /v2/notifications endpoint intermittently @CustomerCare,Technical,Positive,3
+TKT-1422,2025-10-14T01:54:51Z,"hi, quick question about compatibility with ios vs android https://tinyurl.com/tk882status @billing_team",Inquiry,Neutral,1
+TKT-1423,2026-08-21T10:22:02Z,suggestion: let us customize the profile dashboard layout <br/> 😡,Feature_Request,Positive,1
+TKT-1424,2025-09-21T05:13:33Z,DOWNGRADED TO PRO BUT STILL BEING BILLED AT THE OLD RATE &NBSP; </P> !! 😤 ASAP,Billing,Negative,3
+TKT-1425,2026-02-13T21:23:14Z,"the export widget is completely blank on my end, see screenshot 🔥 🤦 wouldn't've idk",Technical,Negative,2
+TKT-1426,2025-10-05T21:32:46Z,suggestion: let us customize the exprot dashboard layout !! ✅ 🔥 u,Feature_Request,Neutral,1
+TKT-1427,2025-11-02T07:35:33Z,any plans to support bulk export for export? would save us hours &lt; https://bit.ly/3xR434fa @CustomerCare !!!!! 😡 afaik,Feature_Request,Neutral,2
+TKT-1428,2026-07-31T02:48:13Z,"billing cycle is confusing, does it reset on the 1st or on signup date @support_help ❌",Billing,Negative,4
+TKT-1429,2025-09-06T12:51:53Z,does the Enterprise PLAN include reports access or is THAT a separate addon https://bit.ly/3xR599fa,Inquiry,Positive,1
+TKT-1430,2026-08-24T16:56:56Z,downgraded to Pro but still BEING billed at the old rate http://support.example.com/ticket/215 ?!?! AIN'T,Billing,Negative,4
+TKT-1431,2026-05-20T04:23:57Z,"notifications stopped working after the last update, tried reinstalling w/o luck &amp; &amp; #awful #urgent",Technical,Negative,5
+TKT-1432,2025-11-30T17:18:20Z,just curious what the difference is between Starter and the enterprise tier @support_help ... ❌,Inquiry,Neutral,1
+TKT-1433,2025-10-03T00:40:08Z,"phishing email pretending to be your support team, reporting it here",Security,Negative,4
+TKT-1434,2026-04-11T11:08:04Z,the app keeps crashing veery time i open the export tab 😡 🤦,Technical,Positive,3
+TKT-1435,2026-02-28T20:29:35Z,"I was charged $9.99 twice this month for my Team subscription, can someone explain why &gt; 💀 ✅",Billing,Negative,4
+TKT-1436,2025-10-20T10:24:29Z,why did my bill jump from $29.00 TO $49.00 without any notice??? 😡 u,Billing,Negative,3
+TKT-1437,2026-02-19T12:05:38Z,requesting a refund for the Premium plan i cancelled last quarter 😡 ain't,Billing,Negative,3
+TKT-1438,2026-01-30T16:28:05Z,"i think someone accessed my account, saw a login from an unknown device https://tinyurl.com/tk633status @CustomerCare",Security,Neutral,2
+TKT-1439,2026-04-16T19:56:58Z,whats the typical response time for support tickets like this one &map; #greatservice #refund w/o,Inquiry,Negative,2
+TKT-1440,2026-08-14T19:19:19Z,"pls add an undo button, lost an hour of work YESTERDAY <BR/> &lt; ✅",Feature_Request,Positive,2
+TKT-1441,2026-02-01T04:23:44Z,can we get keyboard shortcuts for upload files? power users would appreciate it 🤦,Feature_Request,Negative,2
+TKT-1442,2026-06-11T20:39:57Z,feature idea - scheduled reports for reports sent weekly via emial https://tinyurl.com/tk829status,Feature_Request,Neutral,1
+TKT-1443,2025-12-15T22:21:28Z,requesting a public api so we can automate update settings 😭,Feature_Request,Neutral,3
+TKT-1444,2026-05-25T14:06:46Z,"dashboard has been loading forever, been stuck on spinner for 10 mins 🙄",Technical,Negative,4
+TKT-1445,2026-05-13T21:32:12Z,would love integration with slack for integrations alerts,Feature_Request,Negative,3
+TKT-1446,2026-02-20T16:16:20Z,"hope you consider adding offline mode someday, huge win for US https://tinyurl.com/tk852status 😡",Feature_Request,Positive,2
+TKT-1447,2025-12-11T20:33:43Z,the app keeps crashing every time i open the reports tab 😡 u,Technical,Negative,3
+TKT-1448,2026-07-09T16:26:52Z,is there a student discount available for Team @CustomerCare,Inquiry,Positive,1
+TKT-1449,2026-06-10T21:41:49Z,CAN I GET AN INVOICE EMAILED TO ACCOUNTING@MYCOMPANY.COM FOR $9.00 !!!!! 🔥,Billing,Negative,2
+TKT-1450,2026-03-13T09:46:52Z,can i get an invoice emailed to accounting@mycompany.com for $99.99 !!!!! 🙄 🤦,Billing,Negative,4
+TKT-1451,2026-03-16T23:33:35Z,requesting a refund for the enterprise plan i cancelled last quarter,Billing,Negative,4
+TKT-1452,2026-06-30T21:48:14Z,"2fa isnt sending codes to my phone anymore, locked out of my account ????",Security,Negative,5
+TKT-1453,2025-12-07T07:38:29Z,"THE ANALYTICS WIDGET IS COMPLETELY BLANK ON MY END, SEE SCREENSHOT",Technical,Negative,5
+TKT-1454,2026-01-29T23:40:07Z,DOWNGRADED TO BASIC BUT STILL BEING BILLED AT THE OLD RATE,Billing,Positive,4
+TKT-1455,2025-12-27T22:22:27Z,"I was charged $99.49 twice this month for my Premium subscription, can someone explain why !!!!!",Billing,Negative,3
+TKT-1456,2026-04-27T02:15:59Z,FEATURE IDEA - SCHEDULED REPORTS FOR ANALYTICS SENT WEEKLY VIA EMAIL &LT; HTTP://BIT.LY/REFUND-488 🔥 ✅ TBH,Feature_Request,Negative,3
+TKT-1457,2025-12-30T18:12:35Z,support,Billing,Neutral,5
+TKT-1458,2026-03-14T12:50:19Z,requesting a refnud for the Starter plan i cancelled last billing cycle @support_help ???? 🤦 tbh,Billing,Neutral,2
+TKT-1459,2026-07-11T16:56:09Z,wouldn't've feature idea - scheduled reports for search sent weekly via email ...,Feature_Request,Neutral,3
+TKT-1460,2025-10-13T01:38:58Z,api returns 500 when hitting /v2/dashboard endpoint intermittently <br/> <p> @support_help !!!!! afaik,Technical,Negative,2
+TKT-1461,2025-12-16T23:39:55Z,suggestion: let us customize the EXPORT DASHBOARD layout,Feature_Request,Neutral,2
+TKT-1462,2025-09-08T00:18:52Z,does the Enterprise plan include dashboard access or is that a separate addon &lt; @billing_team,Inquiry,Neutral,2
+TKT-1463,2025-08-25T16:41:27Z,the app keeps crashing every time i open the calendar tab 😡 &gt; <br/> http://bit.ly/refund-678 couldn't've @help_desk !!,Technical,Negative,3
+TKT-1464,2026-08-21T19:11:36Z,"PHISHING EMAIL PRETENDING TO BE YOUR SUPPORT TEAM, REPORTING IT HEER </DIV> HTTPS://TINYURL.COM/TK291STATUS !! 🔥 W/O",Security,Negative,4
+TKT-1465,2025-09-26T22:42:00Z,my account got locked after multiple failed login attempts that werent me @support_help btw,Security,Negative,3
+TKT-1466,2026-04-06T01:57:50Z,the invoice #34931 shows an extra fee i dont recognize @help_desk #greatservice #urgent 👍,Billing,Negative,2
+TKT-1467,2026-04-09T23:44:04Z,ANY PLANS TO SUPPORT BULK EXPORT FOR NOTIFICATIONS? WOULD SAVE US HOURS #HELP ????,Feature_Request,Negative,3
+TKT-1468,2026-04-12T10:58:01Z,the app keeps crashing every time i open the search tab 😡 http://bit.ly/refund-123 !!,Technical,Negative,4
+TKT-1469,2026-06-04T10:16:09Z,"dashboard has been loading forever, been stuck on spinner for 10 mins #refund",Technical,Negative,5
+TKT-1470,2026-02-02T15:47:32Z,"I understand that bugs happen and that no software is perfect, but what really concerns me is the lack of communication and the feeling that these issues are not being taken seriously internally, especially given how much we pay annually for the enterprise tier of this product.
+
+I really do want to keep using your product because when it works, it works well, and I have recommended it to several colleagues in the past, but my patience is wearing thin and I need to see real action soon or we will have to start evaluating alternatives, which would be a shame after all this time.
+
+At this point I am requesting a full audit of my account, a credit for the affected billing periods, and some kind of concrete timeline for when the sync issue will actually be fixed, because vague reassurances are no longer acceptable to me or to my team who depend on this tool daily. #broken 💀",Technical,Negative,5
+TKT-1471,2026-03-10T11:23:49Z,"hope you consider adding offline mode someday, huge win for us http://bit.ly/refund-727",Feature_Request,Positive,2
+TKT-1472,2026-01-08T18:56:15Z,api returns 500 when hitting /v2/notifications endpoint intermittently https://tinyurl.com/tk501status !!!!! 🤦,Technical,Negative,4
+TKT-1473,2025-11-07T05:28:30Z,can i get an invoice emailed to accounting@mycompany.com for $49.99 ❌ 🔥 ain't rn,Billing,Negative,1
+TKT-1474,2026-03-11T00:57:53Z,noticed suspicious activity on my account from an IP in another country #urgent rn,Security,Positive,3
+TKT-1475,2025-12-20T22:40:32Z,getting error code 0x8007045d when i try to invite teammates,Technical,Negative,5
+TKT-1476,2026-02-06T05:05:53Z,getting error code e1042 when i try to generate reports @billing_team,Technical,Negative,4
+TKT-1477,2026-04-27T17:24:43Z,noticed suspicious activity on my account from an IP in another country ?!?!,Security,Negative,5
+TKT-1478,2025-11-15T23:23:57Z,suggestion: let us customize the profile dashboard layout https://tinyurl.com/tk433status !!,Feature_Request,Negative,2
+TKT-1479,2025-09-05T17:31:04Z,"2fa isnt sending codes to my phone anymore, locked out of my account <br/> @support_help",Security,Negative,4
+TKT-1480,2026-03-31T14:38:41Z,requesting a refund for the team plan i cancelled last month 🤦 shouldn't've idk,Billing,Positive,3
+TKT-1481,2025-09-10T12:52:37Z,HOW many team members can i add on THE Enterprise plan https://tinyurl.com/tk967status 👍 😭,Inquiry,Positive,2
+TKT-1482,2026-02-13T06:37:13Z,the app keeps crashing every time i open  the notifications tab 😡,Technical,Negative,2
+TKT-1483,2025-12-20T05:48:55Z,my auto-renewal kicked in even tho i turned it off in settings ✅,Billing,Positive,3
+TKT-1484,2026-06-09T08:07:57Z,requesting a refund for the Basic plan i cancelled last week <p> ✅,Billing,Neutral,5
+TKT-1485,2026-04-11T10:47:29Z,"2fa isnt sending codes to my phone anymore, locked out of my account ✅",Security,Negative,5
+TKT-1486,2026-04-25T08:29:41Z,can i get an invoice emailed to accounting@mycompany.com for $29.99,Billing,Neutral,5
+TKT-1487,2026-07-31T14:52:28Z,API RETURNS 500 WHEN HITTING /V2/PROFILE ENDPOINT INTERMITTENTLY,Technical,Negative,4
+TKT-1488,2026-07-12T03:33:03Z,adding multi-language support would help our international team a lot ❌ pls,Feature_Request,Neutral,2
+TKT-1489,2026-06-22T22:58:04Z,"hope you consider adding offline mode someday, huge win for us !!",Feature_Request,Neutral,3
+TKT-1490,2025-09-06T11:20:46Z,"export to csv fails silently, no error msg no file @billing_team #help #refund !! 😡",Technical,Negative,3
+TKT-1491,2026-04-04T01:57:48Z,do you support integration wtih google workspace ain't asap,Inquiry,Neutral,2
+TKT-1492,2025-09-02T17:29:26Z,"I was charged $99.00 twice this month for my Starter subscription, can someone explain why @CustomerCare #urgent",Billing,Negative,2
+TKT-1493,2026-01-18T14:17:15Z,"dashboard has been loading forever, eben stuck on spinner for 10 mins <p> &gt; @billing_team #refund ?!?!",Technical,Negative,5
+TKT-1494,2026-07-24T02:37:34Z,"cant login on chrome but works fine on firefox, weird ❌ tbh",Technical,Negative,5
+TKT-1495,2026-07-04T09:18:42Z,requesting a public api so we can automate sync calendar </p> <br/> http://support.example.com/ticket/644,Feature_Request,Neutral,1
+TKT-1496,2026-05-06T18:53:23Z,requesting a public api so we can automate sync calendar &gt; https://tinyurl.com/tk891status,Feature_Request,Neutral,2
+TKT-1497,2026-05-17T04:36:40Z,THE INVOICE #98829  SHOWS AN EXTRA FEE I DONT RECOGNIZE ???? U,Billing,Neutral,3
+TKT-1498,2026-05-23T13:22:35Z,ANY PLANS TO SUPPORT BULK EXPORT FOR EXPORT? WOULD SAVE US HOURS <BR/> #HELP,Feature_Request,Positive,1
+TKT-1499,2025-12-16T01:31:12Z,"notifications stopped working after the last update, tried reinstalling w/o luck </div>",Technical,Negative,4
